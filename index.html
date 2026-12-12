@@ -364,7 +364,7 @@ const DATA = {
     { name: "Rusty Mansell", note: "On3 · Fox 5 · profile", url: "https://x.com/RustyMansell_" },
     { name: "Radi Nabulsi", note: "On3 / UGASports · profile", url: "https://www.on3.com/teams/georgia-bulldogs/page/staff/" }
   ],
-  // Highlight videos (YouTube ids). The first three show as thumbnails; the big box (2021 championship video) and the fourth thumbnail are pinned outside this block. Titles are the YouTube titles.
+  // Highlight videos (YouTube ids). The first two show as thumbnails; the big box (2021 championship video) and the last two thumbnails (2022 and 2021 Championship) are pinned outside this block. Titles are the YouTube titles.
   videos: [
     { id: "cLX6w-eyS0k", title: "UGA game highlights: the best moments of Georgia’s third straight SEC Championship", tag: "SEC title game" },
     { id: "RrKdV3DT7As", title: "UGA game highlights: Georgia’s complete domination of Georgia Tech", tag: "Georgia Tech 63–0" },
@@ -545,10 +545,11 @@ const W=["Click","to","play","videos"];const ART="data:image/jpeg;base64,/9j/4AA
    Both live outside the auto-update block so the weekly refresh never replaces them. */
 const CHAMP={src:"2021-championship.mp4",poster:"2021-championship-poster.jpg",title:"2021 National Championship: Dawg Nation celebrates Kelee Ringo's pick-six (SEC Network, Jan. 15, 2022)"};
 const PINNED={id:"T_QTBNZb76c",title:"Georgia Bulldogs 2021 National Champions - \"Revenge\"",tag:"2021 Championship"};
-function drawVideos(){const T=DATA.videos.slice(0,3).concat([PINNED]);
+const PINNED22={id:"7YAfSheMzhE",title:"2022 National Championship",tag:"2022 Championship"};
+function drawVideos(){const T=DATA.videos.slice(0,2).concat([PINNED22,PINNED]);const PIN=x=>x===PINNED||x===PINNED22;
  if(VI<0)$("player").innerHTML=`<video class="champ" controls playsinline preload="metadata" poster="${CHAMP.poster}" aria-label="${esc(CHAMP.title)}"><source src="${CHAMP.src}" type="video/mp4"></video><span class="champtag">2021 National Championship · 41 years in the making</span>`;
  else{const v=T[VI];$("player").innerHTML=`<iframe src="https://www.youtube.com/embed/${encodeURIComponent(v.id)}?autoplay=1&rel=0&playsinline=1" title="${esc(v.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>`}
- $("vthumbs").innerHTML=T.map((x,i)=>`<button type="button" data-pv="${i}" class="${VI===i?"on":""}${x===PINNED?" pin":""}" aria-label="Play: ${esc(x.title)}">${PLAY}<b class="w">${x===PINNED?"2021 Championship":W[i]}</b>${x===PINNED?"":`<span>${esc(x.tag)}</span>`}</button>`).join("");
+ $("vthumbs").innerHTML=T.map((x,i)=>`<button type="button" data-pv="${i}" class="${VI===i?"on":""}${PIN(x)?" pin":""}" aria-label="Play: ${esc(x.title)}">${PLAY}<b class="w">${PIN(x)?x.tag:W[i]}</b>${PIN(x)?"":`<span>${esc(x.tag)}</span>`}</button>`).join("");
  $("vlink").innerHTML=VI<0?`Now showing: ${esc(CHAMP.title)}`:`Now showing: ${esc(T[VI].title)} · <a href="${yt(T[VI].id)}" target="_blank" rel="noopener noreferrer">Open on YouTube</a> · <a href="#" data-pv="-1">Back to the 2021 celebration</a>`}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-pv]");if(!b)return;e.preventDefault();VI=+b.dataset.pv;drawVideos()});
 let QS=[],QI=0,QT=null;
