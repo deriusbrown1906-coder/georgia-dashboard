@@ -610,7 +610,7 @@ document.addEventListener("focusin",e=>{const t=e.target.closest&&e.target.close
 document.addEventListener("focusout",()=>{tt.style.display="none"});
 
 /* ---------- Dawg Pound Gallery: permanent, shuffled on every visit; not part of the auto-update block ---------- */
-const GALLERY=["uga-01.jpg", "uga-02.jpg", "uga-03.jpg", "uga-04.jpg", "uga-05.jpg", "uga-06.jpg", "uga-07.jpg", "uga-09.jpg", "uga-10.jpg", "uga-11.jpg", "uga-12.jpg", "uga-13.jpg", "uga-14.jpg", "uga-15.jpg", "uga-16.jpg", "uga-17.jpg", "uga-18.jpg", "uga-19.jpg", "uga-20.jpg", "uga-21.jpg", "uga-22.jpg", "uga-23.jpg", "uga-24.jpg", "uga-25.jpg", "uga-26.jpg", "uga-27.jpg", "uga-28.jpg", "uga-29.jpg", "uga-30.jpg", "uga-31.jpg", "uga-32.jpg", "uga-33.jpg"];
+const GALLERY=["uga-01.jpg", "uga-02.jpg", "uga-03.jpg", "uga-04.jpg", "uga-05.jpg", "uga-06.jpg", "uga-07.jpg", "uga-09.jpg", "uga-10.jpg", "uga-11.jpg", "uga-12.jpg", "uga-13.jpg", "uga-14.jpg", "uga-15.jpg", "uga-16.jpg", "uga-17.jpg", "uga-18.jpg", "uga-19.jpg", "uga-20.jpg", "uga-21.jpg", "uga-22.jpg", "uga-23.jpg", "uga-24.jpg", "uga-25.jpg", "uga-26.jpg", "uga-27.jpg", "uga-28.jpg", "uga-29.jpg", "uga-30.jpg", "uga-31.jpg", "uga-32.jpg", "uga-33.jpg", "uga-34.jpg", "uga-35.jpg", "uga-36.jpg", "uga-37.jpg"];
 (function(){const P=shuffle(GALLERY.map(f=>"gallery/"+f));let i=0,t=null,playing=!matchMedia("(prefers-reduced-motion:reduce)").matches;
  const img=$("slideImg"),pre=$("slideNext"),box=$("slides");
  function show(n){i=(n+P.length)%P.length;img.classList.add("fade");setTimeout(()=>{img.src=P[i];img.alt="UGA photo "+(i+1)+" of "+P.length;img.classList.remove("fade")},250);$("sCount").textContent=(i+1)+" / "+P.length;pre.src=P[(i+1)%P.length]}
