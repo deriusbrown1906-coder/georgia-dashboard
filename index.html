@@ -176,6 +176,8 @@ dialog#brief{width:min(760px,94vw);max-height:90vh;padding:0;border:2px solid va
 .pk .meter{max-width:520px;margin:10px auto 4px;height:14px;border-radius:99px;overflow:hidden;display:flex;border:1px solid var(--line)}
 .pk .meter i{display:block;background:var(--cr)}.pk .meter u{display:block;background:#0b3a6e;flex:1}
 .vs table td{background:var(--paper)}
+.vssel{font:600 15px system-ui,sans-serif;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);max-width:100%;margin-left:6px}.vsl{font-weight:700;font-size:14px}
+.pkd{max-width:900px;margin:10px auto 0;text-align:left}.pkd summary{cursor:pointer;font-weight:700;color:var(--cr2);text-align:center;padding:6px;border:1px solid var(--line);border-radius:99px;background:var(--paper);list-style-position:inside}
 .pk table.pkt{font-size:13px;text-align:left}.pk table.pkt td{background:var(--paper)}.pk table.pkt td.n{text-align:right;white-space:nowrap;font-weight:700;color:var(--cr2)}
 .vs td.n{text-align:right;font-variant-numeric:tabular-nums}
 .vs .qb td:first-child{width:38%}
@@ -204,7 +206,7 @@ dialog#brief{width:min(760px,94vw);max-height:90vh;padding:0;border:2px solid va
 </div>
 <div class="sans" style="font-weight:700">Broadsheet pick: Georgia by 20 · Model win chance: Georgia 90%, BYU 10%</div>
 <div class="meter" aria-label="Georgia 90 percent, BYU 10 percent"><i style="width:90%"></i><u></u></div>
-<div style="max-width:900px;margin:10px auto 0;overflow-x:auto"><table class="pkt">
+<details class="pkd"><summary class="sans">Show how the model got 34-14</summary><div style="max-width:900px;margin:10px auto 0;overflow-x:auto"><table class="pkt">
 <tr><th>Model step</th><th style="text-align:right">Georgia margin</th><th>Why</th></tr>
 <tr><td>1. Schedule-adjusted ratings</td><td class="n">+15.5</td><td>SP+ rates Georgia 36.0 and BYU 20.5. SP+ adjusts every game for opponent strength and pace, so this already credits Georgia for its SEC schedule.</td></tr>
 <tr><td>2. Near-home site</td><td class="n">+2.0</td><td>Atlanta is about 70 miles from Athens and Georgia is 1-0 there this season. A full home edge is worth about 2.7 points; we give Georgia most of it.</td></tr>
@@ -220,6 +222,7 @@ dialog#brief{width:min(760px,94vw);max-height:90vh;padding:0;border:2px solid va
 <li><b>One honest caution:</b> by SP+'s own strength of schedule, the two schedules are closer than the logos suggest (Georgia 38th, BYU 44th). The bigger difference is that Georgia beat its top opponents by more, which is exactly what the ratings in step 1 capture.</li>
 <li><b>BYU's path to an upset:</b> win turnovers (it has a 100-yard pick-six this postseason), keep Bachmeier running (13 rushing TDs) and shorten the game.</li>
 </ul>
+</details>
 <div class="muted" style="margin-top:6px">Updated Dec. 19 with schedule, site, injury and rest adjustments. A fan analytics projection, not betting advice.</div>
 </div>
 
@@ -238,97 +241,121 @@ dialog#brief{width:min(760px,94vw);max-height:90vh;padding:0;border:2px solid va
 </div>
 </div>
 
-<div class="box qb"><h3>Quarterback matchup</h3>
-<div style="overflow-x:auto"><table>
-<tr><th></th><th style="text-align:right">Gunner Stockton<br><span style="font-weight:400">UGA · #14 · Sr.</span></th><th style="text-align:right">Bear Bachmeier<br><span style="font-weight:400">BYU · #47 · So.</span></th></tr>
-<tr><td>Games</td><td class="n">13</td><td class="n">13</td></tr>
-<tr><td>Completions / attempts</td><td class="n">216 / 294</td><td class="n">221 / 347</td></tr>
-<tr><td>Completion %</td><td class="n e">73.5%</td><td class="n">63.7%</td></tr>
-<tr><td>Passing yards</td><td class="n e">2,878</td><td class="n">2,800</td></tr>
-<tr><td>Passing yards per game</td><td class="n e">221.4</td><td class="n">215.4</td></tr>
-<tr><td>Yards per attempt</td><td class="n e">9.8</td><td class="n">8.1</td></tr>
-<tr><td>Passing TDs</td><td class="n e">27</td><td class="n">20</td></tr>
-<tr><td>Interceptions</td><td class="n e">4</td><td class="n">9</td></tr>
-<tr><td>TD-to-INT ratio</td><td class="n e">6.8 : 1</td><td class="n">2.2 : 1</td></tr>
-<tr><td>Passer rating</td><td class="n e">183.3</td><td class="n">145.3</td></tr>
-<tr><td>Rushing attempts</td><td class="n">73</td><td class="n eb">151</td></tr>
-<tr><td>Rushing yards</td><td class="n">299</td><td class="n eb">642</td></tr>
-<tr><td>Yards per carry</td><td class="n">4.1</td><td class="n eb">4.3</td></tr>
-<tr><td>Rushing TDs</td><td class="n">5</td><td class="n eb">13</td></tr>
-<tr><td>Total TDs responsible for</td><td class="n">32</td><td class="n eb">33</td></tr>
-<tr><td>Last game</td><td class="n">W 34-17 vs. No. 5 Texas (SEC title)</td><td class="n">15/20, 169 yds, 3 TD, 1 INT; 21 rushes, 73 yds vs. Indiana</td></tr>
-</table></div>
-<div class="muted" style="margin-top:6px"><b>The read:</b> Stockton is the more efficient passer by a wide margin: nearly 10 points higher in completion rate, 1.7 more yards per attempt, a 38-point edge in passer rating and less than half the interceptions. Bachmeier is the bigger running threat, with 13 rushing TDs on more than twice Stockton's carries. Georgia's run defense allows only 3.04 yards per carry.</div>
+<div class="box"><h3>Player matchups</h3>
+<label class="sans vsl" for="vsPos">Compare:</label>
+<select id="vsPos" class="vssel"></select>
+<div id="vsPosOut" style="margin-top:10px;overflow-x:auto"></div>
+<div class="muted" id="vsPosNote" style="margin-top:6px"></div>
 </div>
 </div>
 
-<div class="box" style="margin-top:14px"><h3>Every team stat, side by side</h3>
-<div style="overflow-x:auto">
-<table>
-<tr><th>Category</th><th style="text-align:right">Georgia</th><th style="text-align:right">BYU</th></tr>
-<tr class="grp"><td colspan="3">Résumé</td></tr>
-<tr><td>Record</td><td class="n e">12-1 (SEC champion)</td><td class="n">11-2</td></tr>
-<tr><td>CFP seed</td><td class="n e">No. 1</td><td class="n">No. 8</td></tr>
-<tr><td>Playoff path</td><td class="n">First-round bye</td><td class="n">Beat No. 9 Indiana 31-21 (Dec. 18)</td></tr>
-<tr><td>Record vs. ranked teams</td><td class="n e">5-1</td><td class="n">3-1</td></tr>
-<tr><td>Best wins</td><td class="n">No. 5 Texas 34-17, No. 13 Alabama 20-17, No. 17 Oklahoma 41-13</td><td class="n">No. 3 Notre Dame 28-24, No. 8 Indiana 31-21, No. 14 Arizona 28-17</td></tr>
-<tr><td>Losses</td><td class="n">No. 23 Auburn 24-27</td><td class="n">UCF 31-39, No. 2 Utah 20-28</td></tr>
-<tr><td>Road and neutral games</td><td class="n e">6-0</td><td class="n">3-2</td></tr>
-<tr><td>Days of rest before Jan. 1</td><td class="n">27</td><td class="n">14</td></tr>
-<tr class="grp"><td colspan="3">Schedule-adjusted ratings and splits</td></tr>
-<tr><td>SP+ rating (schedule- and pace-adjusted)</td><td class="n e">36.0 (1st)</td><td class="n">20.5 (12th)</td></tr>
-<tr><td>SP+ offense</td><td class="n e">42.3 (1st)</td><td class="n">34.4 (22nd)</td></tr>
-<tr><td>SP+ defense (points allowed, lower is better)</td><td class="n e">7.0 (1st)</td><td class="n">15.3 (14th)</td></tr>
-<tr><td>SP+ special teams</td><td class="n">0.8</td><td class="n eb">1.4 (11th)</td></tr>
-<tr><td>SP+ strength of schedule rank</td><td class="n e">38th</td><td class="n">44th</td></tr>
-<tr><td>Margin vs. ranked opponents</td><td class="n e">+16.5 (5-1)</td><td class="n">+4.3 (3-1)</td></tr>
-<tr><td>Points for / against at home</td><td class="n">49.6 / 14.0 (6-1)</td><td class="n">33.9 / 14.5 (8-0)</td></tr>
-<tr><td>Points for / against on road and neutral sites</td><td class="n e">33.7 / 12.0 (6-0)</td><td class="n">28.0 / 25.8 (3-2)</td></tr>
-<tr class="grp"><td colspan="3">Scoring</td></tr>
-<tr><td>Points per game</td><td class="n e">42.2</td><td class="n">31.6</td></tr>
-<tr><td>Points allowed per game</td><td class="n e">13.1</td><td class="n">18.8</td></tr>
-<tr><td>Average margin</td><td class="n e">+29.1</td><td class="n">+12.8</td></tr>
-<tr><td>Total points scored / allowed</td><td class="n">549 / 170</td><td class="n">411 / 245</td></tr>
-<tr class="grp"><td colspan="3">Offense</td></tr>
-<tr><td>Total yards per game</td><td class="n e">459.5</td><td class="n">393.0</td></tr>
-<tr><td>Yards per play</td><td class="n e">7.21</td><td class="n">6.14</td></tr>
-<tr><td>Rushing yards per game</td><td class="n e">202.5</td><td class="n">173.8</td></tr>
-<tr><td>Yards per carry</td><td class="n e">5.45</td><td class="n">4.72</td></tr>
-<tr><td>Rushing TDs</td><td class="n e">36</td><td class="n">29</td></tr>
-<tr><td>Passing yards per game</td><td class="n e">257.0</td><td class="n">219.2</td></tr>
-<tr><td>Completion %</td><td class="n e">72.8%</td><td class="n">63.5%</td></tr>
-<tr><td>Passing TDs / INTs</td><td class="n e">31 / 4</td><td class="n">21 / 10</td></tr>
-<tr><td>Team passer rating</td><td class="n e">181.2</td><td class="n">145.2</td></tr>
-<tr><td>Leading rusher</td><td class="n">Dwight Phillips Jr.: 692 yds, 7.1 avg</td><td class="n">LJ Martin: 698 yds, 6.0 avg (9 games)</td></tr>
-<tr><td>Rushing TD leader</td><td class="n">Nate Frazier: 11</td><td class="n">Bear Bachmeier: 13</td></tr>
-<tr><td>Third-down conversion %*</td><td class="n e">53.1%</td><td class="n">51.6%</td></tr>
-<tr><td>Fourth-down conversion %*</td><td class="n e">70.0%</td><td class="n">58.8%</td></tr>
-<tr><td>Red-zone scoring %*</td><td class="n e">91.2%</td><td class="n">84.0%</td></tr>
-<tr class="grp"><td colspan="3">Defense</td></tr>
-<tr><td>Yards allowed per game</td><td class="n e">261.1</td><td class="n">307.0</td></tr>
-<tr><td>Yards per play allowed</td><td class="n e">4.29</td><td class="n">4.76</td></tr>
-<tr><td>Rushing yards allowed per game</td><td class="n e">94.4</td><td class="n">115.9</td></tr>
-<tr><td>Opponent yards per carry</td><td class="n e">3.04</td><td class="n">3.68</td></tr>
-<tr><td>Rushing TDs allowed</td><td class="n e">9</td><td class="n">11</td></tr>
-<tr><td>Passing yards allowed per game</td><td class="n e">166.7</td><td class="n">191.1</td></tr>
-<tr><td>Opponent passer rating</td><td class="n e">109.9</td><td class="n">116.1</td></tr>
-<tr><td>Passing TDs allowed</td><td class="n e">12</td><td class="n">18</td></tr>
-<tr><td>Interceptions</td><td class="n">11</td><td class="n eb">12</td></tr>
-<tr><td>Opponent third-down %*</td><td class="n e">33.9%</td><td class="n">41.7%</td></tr>
-<tr><td>Opponent red-zone scoring %*</td><td class="n e">82.1%</td><td class="n">83.3%</td></tr>
-<tr class="grp"><td colspan="3">Turnovers, special teams and discipline</td></tr>
-<tr><td>Takeaways</td><td class="n e">22</td><td class="n">17</td></tr>
-<tr><td>Giveaways</td><td class="n e">11</td><td class="n">16</td></tr>
-<tr><td>Turnover margin</td><td class="n e">+11</td><td class="n">+1</td></tr>
-<tr><td>Field goals</td><td class="n">15 of 20 (75%)</td><td class="n eb">13 of 16 (81%)</td></tr>
-<tr><td>Extra points</td><td class="n">72 of 72</td><td class="n">52 of 52</td></tr>
-<tr><td>Time of possession per game*</td><td class="n e">32:52</td><td class="n">31:06</td></tr>
-<tr><td>Penalties per game</td><td class="n e">4.6 (45.0 yds)</td><td class="n">5.7 (45.9 yds)</td></tr>
-</table>
-</div>
-<div class="muted" style="margin-top:8px">Bold red marks a Georgia edge; bold blue marks a BYU edge. Season totals are all 13 games for both teams and include BYU's Dec. 18 playoff win over Indiana. *BYU's down-and-distance, red-zone and possession figures cover its first 12 games. Sources: cfbstats.com team and player pages (through Dec. 16), ESPN SP+ ratings, the official Indiana-BYU box score and the CFP bracket.</div>
+<div class="box" style="margin-top:14px"><h3>Team stat comparison</h3>
+<label class="sans vsl" for="vsGrp">Show:</label>
+<select id="vsGrp" class="vssel"></select>
+<div id="vsGrpOut" style="margin-top:10px;overflow-x:auto"></div>
+<div class="muted" id="vsGrpNote" style="margin-top:6px"></div>
+<div class="muted" style="margin-top:8px">Bold red marks a Georgia edge; bold blue marks a BYU edge. Season totals cover all 13 games for both teams and include BYU's Dec. 18 playoff win over Indiana. Sources: cfbstats.com team and player pages (through Dec. 16), ESPN SP+ ratings, the official Indiana-BYU box score and the CFP bracket.</div>
 </div>
 </section>
+<script>
+(function(){
+var G='e',B='eb',N='';
+// [label, georgia, byu, edge]
+var groups=[
+{k:'res',t:'Résumé',rows:[
+['Record','12-1 (SEC champion)','11-2',G],['CFP seed','No. 1','No. 8',G],['Playoff path','First-round bye','Beat No. 9 Indiana 31-21 (Dec. 18)',N],
+['Record vs. ranked teams','5-1','3-1',G],['Best wins','No. 5 Texas 34-17, No. 13 Alabama 20-17, No. 17 Oklahoma 41-13','No. 3 Notre Dame 28-24, No. 8 Indiana 31-21, No. 14 Arizona 28-17',N],
+['Losses','No. 23 Auburn 24-27','UCF 31-39, No. 2 Utah 20-28',N],['Road and neutral games','6-0','3-2',G],['Days of rest before Jan. 1','27','14',N]]},
+{k:'adj',t:'Schedule-adjusted ratings and splits',rows:[
+['SP+ rating (schedule- and pace-adjusted)','36.0 (1st)','20.5 (12th)',G],['SP+ offense','42.3 (1st)','34.4 (22nd)',G],['SP+ defense (lower is better)','7.0 (1st)','15.3 (14th)',G],
+['SP+ special teams','0.8','1.4 (11th)',B],['SP+ strength of schedule rank','38th','44th',G],['Margin vs. ranked opponents','+16.5 (5-1)','+4.3 (3-1)',G],
+['Points for / against at home','49.6 / 14.0 (6-1)','33.9 / 14.5 (8-0)',N],['Points for / against on road and neutral sites','33.7 / 12.0 (6-0)','28.0 / 25.8 (3-2)',G]]},
+{k:'off',t:'Offense vs. offense',rows:[
+['Points per game','42.2','31.6',G],['Total yards per game','459.5','393.0',G],['Yards per play','7.21','6.14',G],['Rushing yards per game','202.5','173.8',G],
+['Yards per carry','5.45','4.72',G],['Rushing TDs','36','29',G],['Passing yards per game','257.0','219.2',G],['Completion %','72.8%','63.5%',G],
+['Passing TDs / INTs','31 / 4','21 / 10',G],['Team passer rating','181.2','145.2',G],['Third-down conversion %*','53.1%','51.6%',G],
+['Fourth-down conversion %*','70.0%','58.8%',G],['Red-zone scoring %*','91.2%','84.0%',G],['Time of possession per game*','32:52','31:06',G]]},
+{k:'def',t:'Defense vs. defense',rows:[
+['Points allowed per game','13.1','18.8',G],['Yards allowed per game','261.1','307.0',G],['Yards per play allowed','4.29','4.76',G],
+['Rushing yards allowed per game','94.4','115.9',G],['Opponent yards per carry','3.04','3.68',G],['Rushing TDs allowed','9','11',G],
+['Passing yards allowed per game','166.7','191.1',G],['Opponent passer rating','109.9','116.1',G],['Passing TDs allowed','12','18',G],
+['Interceptions','11','12',B],['Takeaways','22','17',G],['Opponent third-down %*','33.9%','41.7%',G],['Opponent red-zone scoring %*','82.1%','83.3%',G],
+['Sack leader','Chris Cole, 6.0','Tausili Akana, 4.5',G],['Tackle leader','Chris Cole, 78','Cade Uluave, 76*',N]]},
+{k:'ugaO',t:'Georgia offense vs. BYU defense',hd:['Georgia offense','BYU defense'],rows:[
+['Points per game: scored vs. allowed','42.2','18.8',G],['Yards per play: gained vs. allowed','7.21','4.76',G],
+['Rushing: yards per carry vs. allowed','5.45','3.68',G],['Passing: yards per game vs. allowed','257.0','191.1',G],
+['Passer rating vs. allowed','181.2','116.1',G],['Third down: converted vs. allowed*','53.1%','41.7%',G],
+['Red zone: scoring vs. allowed*','91.2%','83.3%',G],['Ball security: Georgia giveaways vs. BYU takeaways','11','17',N]]},
+{k:'byuO',t:'BYU offense vs. Georgia defense',hd:['Georgia defense','BYU offense'],rows:[
+['Points per game: allowed vs. scored','13.1','31.6',G],['Yards per play: allowed vs. gained','4.29','6.14',G],
+['Rushing: yards per carry allowed vs. gained','3.04','4.72',G],['Passing: yards per game allowed vs. gained','166.7','219.2',G],
+['Passer rating: allowed vs. BYU','109.9','145.2',G],['Third down: allowed vs. converted*','33.9%','51.6%',G],
+['Red zone: allowed vs. scoring*','82.1%','84.0%',G],['Ball hawking: takeaways vs. giveaways','22','16',G]]},
+{k:'st',t:'Turnovers, special teams and discipline',rows:[
+['Takeaways','22','17',G],['Giveaways','11','16',G],['Turnover margin','+11','+1',G],['Field goals','15 of 20 (75%)','13 of 16 (81%)',B],
+['Extra points','72 of 72','52 of 52',N],['Penalties per game','4.6 (45.0 yds)','5.7 (45.9 yds)',G]]}
+];
+groups.push({k:'all',t:'All team stats',rows:null});
+var pos=[
+{k:'qb',t:'Quarterback vs. quarterback',a:'Gunner Stockton · #14 · Sr.',b:'Bear Bachmeier · #47 · So.',rows:[
+['Games','13','13',N],['Completions / attempts','216 / 294','221 / 347',N],['Completion %','73.5%','63.7%',G],['Passing yards','2,878','2,800',G],
+['Passing yards per game','221.4','215.4',G],['Yards per attempt','9.8','8.1',G],['Passing TDs','27','20',G],['Interceptions','4','9',G],
+['TD-to-INT ratio','6.8 : 1','2.2 : 1',G],['Passer rating','183.3','145.3',G],['Rushing attempts','73','151',B],['Rushing yards','299','642',B],
+['Yards per carry','4.1','4.3',B],['Rushing TDs','5','13',B],['Total TDs responsible for','32','33',B],
+['Last game','W 34-17 vs. No. 5 Texas (SEC title)','15/20, 169 yds, 3 TD, 1 INT; 21 rushes, 73 yds vs. Indiana',N]],
+n:'Stockton is the more efficient passer: nearly 10 points higher in completion rate, 1.7 more yards per attempt and less than half the interceptions. Bachmeier is the bigger running threat, and he played through a cut on his throwing hand vs. Indiana.'},
+{k:'rb1',t:'Top running back vs. top running back',a:'Dwight Phillips Jr. · RB',b:'LJ Martin · RB',rows:[
+['Games','13','9',N],['Carries','98','116',N],['Rushing yards','692','698',B],['Yards per carry','7.06','6.02',G],['Rushing TDs','3','6',B],
+['Rushing yards per game','53.2','77.6',B],['Receiving vs. Indiana','—','2 catches, 20 yds, 1 TD',N]],
+n:'Martin, the 2025 Big 12 Offensive Player of the Year, missed time with an ankle injury and is healthy now. Phillips carried the load in the SEC title game with Nate Frazier out.'},
+{k:'rb2',t:'No. 2 running back vs. No. 2 running back',a:'Nate Frazier · RB',b:'Preston Rex · RB',rows:[
+['Games','10','11',N],['Carries','103','56',N],['Rushing yards','578','286',G],['Yards per carry','5.61','5.11',G],['Rushing TDs','11','2',G],
+['Rushing yards per game','57.8','26.0',G],['Status','Missed SEC title game (ankle); expected back','Healthy',N]],
+n:'Frazier is Georgia\'s touchdown back (11) and the biggest returning piece for the Peach Bowl. Georgia also expects RB Chauncey Bowens (7 rushing TDs) back from a foot injury.'},
+{k:'wr1',t:'Top receiver vs. top receiver',a:'Talyn Taylor · WR · So.',b:'Legend Glasker · WR · Fr.',rows:[
+['Games','13','13',N],['Receptions','39','57',B],['Receiving yards','671','902',B],['Yards per catch','17.2','15.8',G],['Receiving TDs','7','7',N],
+['Receiving yards per game','51.6','69.4',B]],
+n:'Glasker is BYU\'s go-to target and also had two carries for 41 yards vs. Indiana. Taylor is Georgia\'s big-play threat at more than 17 yards a catch.'},
+{k:'wr2',t:'No. 2 receiver vs. No. 2 receiver',a:'Craig Dandridge · WR · Fr.',b:'Kyler Kasper · WR · Jr.',rows:[
+['Games','13','13',N],['Receptions','35','45',B],['Receiving yards','560','692',B],['Yards per catch','16.0','15.4',G],['Receiving TDs','3','6',B],
+['Receiving yards per game','43.1','53.2',B]],
+n:'Kasper caught 3 passes for 71 yards and a TD vs. Indiana. Georgia spreads the ball more: five players have 200+ receiving yards.'},
+{k:'te',t:'Top tight end vs. top tight end',a:'Jaden Reddell · TE · Jr.',b:'Walker Lyons · TE · Jr.',rows:[
+['Games','13','13',N],['Receptions','16','47',B],['Receiving yards','308','572',B],['Yards per catch','19.3','12.2',G],['Receiving TDs','1','2',B]],
+n:'Lyons is a volume target for BYU. Georgia splits tight end work between Reddell and Lawson Luckie (19 catches, 269 yds, 3 TDs).'},
+{k:'sack',t:'Top pass rusher vs. top pass rusher',a:'Chris Cole · ILB · Jr.',b:'Tausili Akana · DE · Jr.',rows:[
+['Games','13','12*',N],['Sacks','6.0','4.5',G],['Sack yards','32','28',G],['Tackles','78','—',N]],
+n:'Georgia\'s No. 2 and No. 3 rushers have 4.0 sacks each (Raylen Wilson, Gabe Harris Jr.). BYU\'s No. 2, DE Bodie Schoonover (4.0 sacks), missed the Indiana game, and Nusi Taumoepeau added a sack vs. Indiana for 3.0.'},
+{k:'tkl',t:'Top tackler vs. top tackler',a:'Chris Cole · ILB · Jr.',b:'Cade Uluave · LB · Sr.',rows:[
+['Games','13','12*',N],['Solo tackles','50','45',G],['Assisted tackles','28','31',B],['Total tackles','78','76',G],['Sacks','6.0','2.5',G]],
+n:'Cole leads Georgia in both tackles and sacks. Next up: Raylen Wilson (72) for Georgia, Faletau Satuala (61) for BYU.'},
+{k:'int',t:'Top ball hawk vs. top ball hawk',a:'KJ Bolden · DB · Jr.',b:'Tommy Prassas · S · So.',rows:[
+['Games','12','13',N],['Interceptions','3','3',N],['Return TDs','0','1',B],['Total tackles','—','41*',N]],
+n:'BYU safety Faletau Satuala returned an interception 100 yards for a TD vs. Indiana. Georgia\'s secondary has spread its picks: Demello Jones and Ellis Robinson IV have 2 each.'}
+];
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function tbl(h1,h2,h3,rows){
+ var o='<table><tr><th>'+esc(h1)+'</th><th style="text-align:right">'+esc(h2)+'</th><th style="text-align:right">'+esc(h3)+'</th></tr>';
+ rows.forEach(function(r){
+  if(r.grp){o+='<tr class="grp"><td colspan="3">'+esc(r.grp)+'</td></tr>';return}
+  o+='<tr><td>'+esc(r[0])+'</td><td class="n '+(r[3]==G?'e':'')+'">'+esc(r[1])+'</td><td class="n '+(r[3]==B?'eb':'')+'">'+esc(r[2])+'</td></tr>'});
+ return o+'</table>'}
+var ps=document.getElementById('vsPos'),po=document.getElementById('vsPosOut'),pn=document.getElementById('vsPosNote');
+var gs=document.getElementById('vsGrp'),go=document.getElementById('vsGrpOut'),gn=document.getElementById('vsGrpNote');
+if(!ps||!gs)return;
+pos.forEach(function(p,i){var op=document.createElement('option');op.value=i;op.textContent=p.t;ps.appendChild(op)});
+groups.forEach(function(g,i){var op=document.createElement('option');op.value=i;op.textContent=g.t;gs.appendChild(op)});
+function showPos(){var p=pos[+ps.value];po.innerHTML=tbl('',p.a,p.b,p.rows);pn.innerHTML='<b>The read:</b> '+esc(p.n)+(JSON.stringify(p.rows).indexOf('*')>-1?' *BYU tackle and sack totals cover its first 12 games.':'')}
+function showGrp(){var g=groups[+gs.value],rows,h=['Category','Georgia','BYU'];
+ if(g.k=='all'){rows=[];groups.forEach(function(x){if(x.rows&&x.k!='ugaO'&&x.k!='byuO'){rows.push({grp:x.t});rows=rows.concat(x.rows)}})}
+ else{rows=g.rows;if(g.hd)h=['Matchup',g.hd[0],g.hd[1]]}
+ go.innerHTML=tbl(h[0],h[1],h[2],rows);
+ gn.textContent=(JSON.stringify(rows).indexOf('*')>-1)?'*BYU figure covers its first 12 games (not in the Indiana box score).':''}
+ps.addEventListener('change',showPos);gs.addEventListener('change',showGrp);
+try{var gi=groups.findIndex(function(g){return g.k=='ugaO'});gs.value=gi}catch(e){}
+showPos();showGrp();
+})();
+</script>
 <!-- ===== end Peach Bowl section ===== -->
 
 <div class="noprint" style="text-align:center;margin:12px 0 0"><button class="bigbtn" id="briefBtn">Generate Dawg Fanatics Brief</button></div>
