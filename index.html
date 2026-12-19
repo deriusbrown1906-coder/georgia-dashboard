@@ -158,6 +158,12 @@ dialog#brief{width:min(760px,94vw);max-height:90vh;padding:0;border:2px solid va
 <div id="tt" role="tooltip"></div>
 <div class="wrap">
 <header class="mast"><small>Villa Rica, Georgia · Last update: <b id="lu"></b> · Next update: <b id="nu"></b></small><h1><svg width="48" height="48" viewBox="0 0 44 44" aria-hidden="true" style="display:inline;vertical-align:middle;margin-right:8px"><ellipse cx="22" cy="22" rx="20" ry="12" transform="rotate(-35 22 22)" fill="#8A0620"/><path d="M13 29 L31 15 M17 21 l4 4 M21 18 l4 4 M25 15 l4 4" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>The Bulldog Broadsheet</h1><small>2026 Georgia football analytics · Third straight SEC title</small></header>
+
+<div class="noprint" style="text-align:center;margin:12px 0 0"><button class="bigbtn" id="briefBtn">Generate Dawg Fanatics Brief</button></div>
+<div class="wire" aria-label="Wire dispatch"><b>WIRE</b><span id="wire"></span></div>
+
+<div class="start noprint"><div><b>View as:</b> <span id="roles"></span><div class="muted" id="roleNote"></div></div></div>
+
 <!-- ===== Peach Bowl: Georgia vs BYU (added Dec 19, 2026) ===== -->
 <style>
 .pk{border:3px solid var(--cr);background:var(--soft);padding:16px 18px;margin:14px 0;text-align:center}
@@ -358,11 +364,6 @@ showPos();showGrp();
 </script>
 <!-- ===== end Peach Bowl section ===== -->
 
-<div class="noprint" style="text-align:center;margin:12px 0 0"><button class="bigbtn" id="briefBtn">Generate Dawg Fanatics Brief</button></div>
-<div class="wire" aria-label="Wire dispatch"><b>WIRE</b><span id="wire"></span></div>
-
-<div class="start noprint"><div><b>View as:</b> <span id="roles"></span><div class="muted" id="roleNote"></div></div></div>
-
 <div class="row c3">
 <div class="box"><h3><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="display:inline;vertical-align:-4px;margin-right:6px"><circle cx="12" cy="12" r="10" fill="#23272e"/><path d="M7 12.5l3.5 3.5L17 9" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Last game</h3><div class="big" id="lastBig"></div><div class="muted" id="lastSub"></div></div>
 <div class="box"><h3><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="display:inline;vertical-align:-4px;margin-right:6px"><ellipse cx="12" cy="12" rx="10" ry="6" transform="rotate(-35 12 12)" fill="#BA0C2F"/><path d="M7 16 L17 8" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>Next game</h3><div class="big" id="nextBig"></div><div class="muted" id="nextSub"></div></div>
@@ -464,7 +465,7 @@ const DATA = {
   nextUpdate: "Sunday, Dec. 13, 1:00 AM ET",
   refreshed: "Dec. 11, 2026, 7:00 PM ET",
   last: { big: "W 34–17", sub: "vs. (5) Texas, SEC Championship, Dec. 5" },
-  next: { big: "Jan. 1, 4:00 PM ET", sub: "Peach Bowl (CFP quarterfinal), Mercedes-Benz Stadium, Atlanta, vs. winner of No. 8 BYU / No. 9 Indiana (Dec. 18, 8:00 PM ET)" },
+  next: { big: "Jan. 1, 4:00 PM ET", sub: "Peach Bowl (CFP quarterfinal), Mercedes-Benz Stadium, Atlanta, vs. No. 8 BYU (beat No. 9 Indiana 31-21 on Dec. 18) · ABC" },
   status: { big: "12–1 · No. 1", sub: "8–1 SEC · AP No. 1 · SRS 25.43 (1st of 138) · SOS 6.04 (21st)" },
   brief: "Georgia is 12–1 (8–1 SEC), SEC champion, AP No. 1 and the No. 1 CFP seed with a bye. SRS 25.43 (1st). 42.2 PPG scored vs. 13.1 allowed (both 2nd of 138). Only loss: Auburn 24–27. Next: Peach Bowl (CFP quarterfinal), Jan. 1, 2027, 4:00 PM ET, Atlanta.",
   // News-only wire. Add verified Kirby Smart quotes to "quotes" as {q:"“…”", by:"Kirby Smart, <date/event>"}; they are mixed into the wire.
