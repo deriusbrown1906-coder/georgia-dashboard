@@ -176,6 +176,7 @@ dialog#brief{width:min(760px,94vw);max-height:90vh;padding:0;border:2px solid va
 .pk .meter{max-width:520px;margin:10px auto 4px;height:14px;border-radius:99px;overflow:hidden;display:flex;border:1px solid var(--line)}
 .pk .meter i{display:block;background:var(--cr)}.pk .meter u{display:block;background:#0b3a6e;flex:1}
 .vs table td{background:var(--paper)}
+.pk table.pkt{font-size:13px;text-align:left}.pk table.pkt td{background:var(--paper)}.pk table.pkt td.n{text-align:right;white-space:nowrap;font-weight:700;color:var(--cr2)}
 .vs td.n{text-align:right;font-variant-numeric:tabular-nums}
 .vs .qb td:first-child{width:38%}
 .vs td.e{font-weight:800;color:var(--cr2)}
@@ -197,18 +198,29 @@ dialog#brief{width:min(760px,94vw);max-height:90vh;padding:0;border:2px solid va
 <h2>No. 1 Georgia vs. No. 8 BYU</h2>
 <div class="muted">Fri., Jan. 1, 2027 · 4 p.m. ET · ABC · Mercedes-Benz Stadium, Atlanta</div>
 <div class="score">
-<div class="tm uga"><b>31</b><span>Georgia</span></div>
+<div class="tm uga"><b>34</b><span>Georgia</span></div>
 <div class="dash">–</div>
-<div class="tm byu"><b>20</b><span>BYU</span></div>
+<div class="tm byu"><b>14</b><span>BYU</span></div>
 </div>
-<div class="sans" style="font-weight:700">Broadsheet pick: Georgia by 11 · Model win chance: Georgia 83%, BYU 17%</div>
-<div class="meter" aria-label="Georgia 83 percent, BYU 17 percent"><i style="width:83%"></i><u></u></div>
+<div class="sans" style="font-weight:700">Broadsheet pick: Georgia by 20 · Model win chance: Georgia 90%, BYU 10%</div>
+<div class="meter" aria-label="Georgia 90 percent, BYU 10 percent"><i style="width:90%"></i><u></u></div>
+<div style="max-width:900px;margin:10px auto 0;overflow-x:auto"><table class="pkt">
+<tr><th>Model step</th><th style="text-align:right">Georgia margin</th><th>Why</th></tr>
+<tr><td>1. Schedule-adjusted ratings</td><td class="n">+15.5</td><td>SP+ rates Georgia 36.0 and BYU 20.5. SP+ adjusts every game for opponent strength and pace, so this already credits Georgia for its SEC schedule.</td></tr>
+<tr><td>2. Near-home site</td><td class="n">+2.0</td><td>Atlanta is about 70 miles from Athens and Georgia is 1-0 there this season. A full home edge is worth about 2.7 points; we give Georgia most of it.</td></tr>
+<tr><td>3. BYU away from Provo</td><td class="n">+1.0</td><td>BYU is 8-0 at home and wins there by 19.4 a game, but 3-2 on the road, winning by only 2.2. Georgia is 6-0 away from Athens and wins by 21.7.</td></tr>
+<tr><td>4. Georgia's returning players</td><td class="n">+1.0</td><td>RB Nate Frazier (11 rushing TDs) sat out the SEC title game and should be back, RB Chauncey Bowens is expected back from a foot injury, and C Drew Bobo returned for Texas.</td></tr>
+<tr><td>5. BYU's injuries</td><td class="n">+1.0</td><td>Bear Bachmeier played through a cut on his throwing hand vs. Indiana, RT Bott Mulitalo left with a leg injury, and DE Bodie Schoonover (tied for the team lead in tackles for loss) missed the game.</td></tr>
+<tr><td>6. Layoff and rust</td><td class="n">−1.0</td><td>Georgia will have gone 27 days without a game, and it lost in the quarterfinal round each of the last two years. BYU played Dec. 18.</td></tr>
+<tr><td><b>Projected margin</b></td><td class="n"><b>+19.5</b></td><td>Rounded to Georgia by 20. Total points set at 48 (between the raw-stats total of 53 and the SP+ total of 43), which gives 34-14.</td></tr>
+</table></div>
 <ul class="why">
-<li><b>How we got the score:</b> blend each offense's scoring with what the other defense allows. Georgia scores 42.2 and BYU allows 18.8, which averages 30.5. BYU scores 31.6 and Georgia allows 13.1, which averages 22.4. Georgia's edges in yards per play (+1.07) and turnover margin (+11 vs. +1), plus a near-home crowd 90 miles from Athens, push it to 31-20.</li>
-<li><b>How we got the win chance:</b> each team's season points scored and allowed give an expected win rate (Georgia 94%, BYU 77%), and the two are matched head to head.</li>
-<li><b>BYU's path to an upset:</b> win the turnover battle (the Cougars returned an interception 100 yards for a TD against Indiana), keep Bear Bachmeier running (13 rushing TDs) and shorten the game. Georgia has also had 27 days off since the SEC title game, compared with BYU's 14.</li>
+<li><b>Win chance:</b> college games land within about 15.5 points of the projected margin two-thirds of the time. A 19.5-point edge on that spread works out to about 90%.</li>
+<li><b>Cross-check against ranked teams only:</b> Georgia went 5-1 and outscored ranked opponents by 16.5 a game; BYU went 3-1 and outscored them by 4.3. That 12-point gap, before the site and injury factors, points the same way.</li>
+<li><b>One honest caution:</b> by SP+'s own strength of schedule, the two schedules are closer than the logos suggest (Georgia 38th, BYU 44th). The bigger difference is that Georgia beat its top opponents by more, which is exactly what the ratings in step 1 capture.</li>
+<li><b>BYU's path to an upset:</b> win turnovers (it has a 100-yard pick-six this postseason), keep Bachmeier running (13 rushing TDs) and shorten the game.</li>
 </ul>
-<div class="muted" style="margin-top:6px">A fan analytics projection built from the season stats below, not betting advice.</div>
+<div class="muted" style="margin-top:6px">Updated Dec. 19 with schedule, site, injury and rest adjustments. A fan analytics projection, not betting advice.</div>
 </div>
 
 <section class="sec vs" id="vsSec"><h2>Georgia vs. BYU: the full comparison</h2>
@@ -263,6 +275,15 @@ dialog#brief{width:min(760px,94vw);max-height:90vh;padding:0;border:2px solid va
 <tr><td>Losses</td><td class="n">No. 23 Auburn 24-27</td><td class="n">UCF 31-39, No. 2 Utah 20-28</td></tr>
 <tr><td>Road and neutral games</td><td class="n e">6-0</td><td class="n">3-2</td></tr>
 <tr><td>Days of rest before Jan. 1</td><td class="n">27</td><td class="n">14</td></tr>
+<tr class="grp"><td colspan="3">Schedule-adjusted ratings and splits</td></tr>
+<tr><td>SP+ rating (schedule- and pace-adjusted)</td><td class="n e">36.0 (1st)</td><td class="n">20.5 (12th)</td></tr>
+<tr><td>SP+ offense</td><td class="n e">42.3 (1st)</td><td class="n">34.4 (22nd)</td></tr>
+<tr><td>SP+ defense (points allowed, lower is better)</td><td class="n e">7.0 (1st)</td><td class="n">15.3 (14th)</td></tr>
+<tr><td>SP+ special teams</td><td class="n">0.8</td><td class="n eb">1.4 (11th)</td></tr>
+<tr><td>SP+ strength of schedule rank</td><td class="n e">38th</td><td class="n">44th</td></tr>
+<tr><td>Margin vs. ranked opponents</td><td class="n e">+16.5 (5-1)</td><td class="n">+4.3 (3-1)</td></tr>
+<tr><td>Points for / against at home</td><td class="n">49.6 / 14.0 (6-1)</td><td class="n">33.9 / 14.5 (8-0)</td></tr>
+<tr><td>Points for / against on road and neutral sites</td><td class="n e">33.7 / 12.0 (6-0)</td><td class="n">28.0 / 25.8 (3-2)</td></tr>
 <tr class="grp"><td colspan="3">Scoring</td></tr>
 <tr><td>Points per game</td><td class="n e">42.2</td><td class="n">31.6</td></tr>
 <tr><td>Points allowed per game</td><td class="n e">13.1</td><td class="n">18.8</td></tr>
@@ -305,7 +326,7 @@ dialog#brief{width:min(760px,94vw);max-height:90vh;padding:0;border:2px solid va
 <tr><td>Penalties per game</td><td class="n e">4.6 (45.0 yds)</td><td class="n">5.7 (45.9 yds)</td></tr>
 </table>
 </div>
-<div class="muted" style="margin-top:8px">Bold red marks a Georgia edge; bold blue marks a BYU edge. Season totals are all 13 games for both teams and include BYU's Dec. 18 playoff win over Indiana. *BYU's down-and-distance, red-zone and possession figures cover its first 12 games. Sources: cfbstats.com team and player pages (through Dec. 16), the official Indiana-BYU box score and the CFP bracket.</div>
+<div class="muted" style="margin-top:8px">Bold red marks a Georgia edge; bold blue marks a BYU edge. Season totals are all 13 games for both teams and include BYU's Dec. 18 playoff win over Indiana. *BYU's down-and-distance, red-zone and possession figures cover its first 12 games. Sources: cfbstats.com team and player pages (through Dec. 16), ESPN SP+ ratings, the official Indiana-BYU box score and the CFP bracket.</div>
 </div>
 </section>
 <!-- ===== end Peach Bowl section ===== -->
